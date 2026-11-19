@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/59a07596-c1aa-4210-a329-8bc3e9509ae1
 
 ## News
 
-- **November 2026:** Inkinesis is accepted at **WACV 2027**. Version 1.0 adds the method described in the paper: anatomical garment ownership, per-chain hinge profiles for the two-joint limbs, rigid wrist carriers for held objects, and Live2D export for Cubism 5.0, together with 30 ready-to-try example characters from the 94-character evaluation.
+- **November 2026:** Inkinesis is accepted at the **AINIME workshop at WACV 2027**. Version 1.0 adds the method described in the paper: anatomical garment ownership, per-chain hinge profiles for the two-joint limbs, rigid wrist carriers for held objects, and Live2D export for Cubism 5.0, together with 30 ready-to-try example characters from the 94-character evaluation.
 
 ## See it move
 
